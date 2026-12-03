@@ -11,7 +11,7 @@ from pathlib import Path
 ENTRY = (
     "I read your three paragraphs aloud to my goldfish Gerald at 2:14 a.m. "
     "— he died halfway through paragraph two, so 'k' was his eulogy, "
-    "my apology, and the shortest funeral ever held."
+    "my apology, and the shortest funeral ever held. The bowl is still there."
 )
 
 
